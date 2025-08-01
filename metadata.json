@@ -1,0 +1,10 @@
+
+{
+  "name": "TouchWise: Tech Help for Seniors",
+  "description": "TouchWise: Inspiring Confidence in Every Click! A simple digital guide to help seniors confidently use smartphones for contacts, photos, payments, and video calls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}
